@@ -1,0 +1,10 @@
+PyQt5==5.15.11
+PyQt5-Qt5==5.15.19
+PyQt5-sip==12.18.0
+Pillow==10.4.0
+requests==2.32.3
+flask==3.0.3
+flask-cors==6.0.5
+pyinstaller==6.21.0
+pyinstaller-hooks-contrib==2026.6
+werkzeug==3.0.3
